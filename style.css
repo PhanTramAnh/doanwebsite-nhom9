@@ -1,0 +1,111 @@
+body {
+    background-color: #fafafa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+/* ÉP KÍCH THƯỚC ẢNH SLIDE BẰNG NHAU */
+.carousel-img {
+    height: 680px !important;
+    object-fit: cover !important; 
+    object-position: center !important; 
+}
+
+/* Tùy chỉnh cho điện thoại: Trên màn hình nhỏ, ảnh bìa sẽ tự động thấp xuống cho cân đối */
+@media (max-width: 768px) {
+    .carousel-img {
+        height: 200px; 
+    }
+}
+
+/* === 3. KHỐI 4 ẢNH TIỆN ÍCH QUẢNG CÁO === */
+.feature-img-item {
+    border-radius: 0 !important; /* KHÔNG BO GÓC ẢNH TIỆN ÍCH */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+}
+/* === 4. HỆ THỐNG THẺ SẢN PHẨM (PRODUCT CARD) === */
+.product-card { 
+    border: 1px solid #f0e6e6; 
+    border-radius: 0 !important; /* KHÔNG BO GÓC TOÀN BỘ THỂ CARD */
+    overflow: hidden; 
+    background-color: #ffffff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+}
+
+.product-card:hover { 
+    transform: translateY(-5px); 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.06); 
+}
+.product-img {
+    width: 100% !important;
+    height: 300px !important;
+    aspect-ratio: 1 / 1 !important; /* Đảm bảo ô ảnh luôn luôn là hình vuông 1:1 */
+    object-fit: cover !important;   /* Ảnh tự lấp đầy khung, không bóp méo hình */
+    padding: 0 !important;          /* TRIỆT TIÊU HOÀN TOÀN KHOẢNG TRẮNG SAI LỆCH XUNG QUANH ANH */
+    margin: 0 !important;
+    border-radius: 0 !important;    /* KHÔNG BO GÓC ẢNH */
+    background-color: #f9f9f9;
+}
+
+/* === 5. TEM GIẢM GIÁ VUÔNG VẮN DÍNH SÁT GÓC === */
+.discount-badge {
+    position: absolute; 
+    top: 0; 
+    right: 0;
+    background-color: #de4e49; 
+    color: white;
+    padding: 6px 12px; 
+    border-radius: 0 !important; /* VUÔNG VỨC TỪNG GÓC CẠNH */
+    font-size: 13px; 
+    font-weight: bold; 
+    z-index: 10;
+}
+
+/* === 6. CHI TIẾT GIÁ & NÚT BẤM === */
+.price-new { 
+    background-color: #fce4e4; 
+    color: var(--brand-red); 
+    font-weight: bold; 
+    padding: 3px 8px; 
+    border-radius: 4px; 
+}
+
+.price-old { 
+    text-decoration: line-through; 
+    color: #898282; 
+    font-size: 13px; 
+}
+
+.btn-order { 
+    background-color: var(--brand-red); 
+    color: rgb(229, 214, 214); 
+    border-radius: 20px; 
+    padding: 5px 22px; 
+    font-weight: bold; 
+    border: none;
+    font-size: 14px;
+    transition: background-color 0.2s ease;
+}
+
+.btn-order:hover { 
+    background-color: #c9676c; 
+}
+
+.hov-icon { 
+    transition: transform 0.2s ease; 
+    cursor: pointer;
+}
+
+.hov-icon:hover { 
+    transform: scale(1.2); 
+}
+
+
+/* Hiệu ứng nhịp tim cho nút Đăng ký */
+.btn-nhip-tim {
+    animation: nhipTim 1.5s infinite;
+}
+
+@keyframes nhipTim {
+    0% { box-shadow: 0 0 0 0 rgba(239, 83, 80, 0.7); }
+    70% { box-shadow: 0 0 0 15px rgba(239, 83, 80, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(239, 83, 80, 0); }
+}
